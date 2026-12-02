@@ -7,6 +7,8 @@ Permite que participantes, mentores y administradores se registren, inicien sesi
 formen equipos, creen proyectos, suban avances, chateen (personal, grupal, con mentor
 y por salas temáticas), reciban retroalimentación y vean anuncios globales.
 
+Desarrollado en conjunto por Laura Camila Duarte Quiceno y Joab Leandro Suárez Correa.
+
 ---
 
 ## Requisitos
