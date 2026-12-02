@@ -76,7 +76,7 @@ Requiere que los **hostnames se resuelvan** entre ambas máquinas y que el puert
 1. En el cliente verás el prompt `> `.
 2. Escribe `/help` para ver los comandos disponibles según tu rol.
 3. Sin sesión iniciada arrancas como **INCOGNITO**: solo `/registrarse`, `/login`, `/help` y `/salir`.
-4. La base ya incluye un usuario **ADMIN** semilla para
+4. La base ya incluye un usuario **ADMIN** semilla (`usuario admin`, contraseña `admin`) para
    poder entrar la primera vez y registrar mentores.
 
 > El proyecto **no trae pruebas** (la carpeta `test/` está vacía). Puedes verificar que
